@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Remote and hybrid jobs for Washington, DC and Northern Virginia, with listed pay starting at $70,000.">
+  <title>Capital Job Board</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap masthead"><strong>Capital Job Board</strong><span>DC / Northern Virginia</span></div></header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">Find your next role.</h1>
+      <p>Remote and hybrid openings for DC and Northern Virginia. Entry-level and associate roles with listed pay starting at $70,000.</p>
+      <p id="freshness" class="muted">Loading feed status…</p>
+    </section>
+    <form id="filters" aria-label="Filter jobs">
+      <label>Search<input id="query" type="search" placeholder="Job title, employer, or location"></label>
+      <label>Career area<select id="category"><option value="">All career areas</option></select></label>
+      <label>Work setup<select id="mode"><option value="">Remote or hybrid</option><option>Remote</option><option>Hybrid</option></select></label>
+      <label>Job type<select id="type"><option value="">Full-time or contract</option><option>Full-time</option><option>Contract</option></select></label>
+    </form>
+    <section aria-labelledby="results-title">
+      <div class="results-bar"><div><h2 id="results-title">Job listings</h2><p id="status" role="status">Loading listings…</p></div>
+        <label>Sort<select id="sort"><option value="new">Newest first</option><option value="pay">Highest starting pay</option></select></label>
+      </div>
+      <div id="listings" class="grid"></div>
+    </section>
+    <noscript>Enable JavaScript to browse the listings.</noscript>
+  </main>
+  <footer class="wrap">Listings come from selected employer career sites and <a href="https://remotive.com/">Remotive</a>. Check the original posting for eligibility and application details.</footer>
+  <template id="card">
+    <article class="card">
+      <div class="tags"></div>
+      <h3></h3>
+      <p class="employer"></p>
+      <p class="location"></p>
+      <p class="pay"></p>
+      <p class="details"></p>
+      <div class="card-bottom"><p class="source"></p><a class="apply">View posting <span aria-hidden="true">↗</span></a></div>
+    </article>
+  </template>
+</body>
+</html>

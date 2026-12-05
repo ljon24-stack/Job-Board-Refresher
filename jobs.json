@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-03T01:43:03.250616+00:00",
+  "failed": 0,
+  "sources": 23,
+  "categories": [
+    "Sales",
+    "Real estate",
+    "China relations",
+    "Japan relations",
+    "Foreign relations",
+    "Contracts",
+    "Business administration / development",
+    "Research",
+    "Procurement",
+    "Specialist"
+  ],
+  "jobs": [
+    {
+      "id": "ashby/ramp:6c1c3192-2508-4805-9dbb-08a4f581b44d",
+      "title": "Sales Development Representative | Public Sector",
+      "company": "Ramp",
+      "location": "New York, NY (HQ); San Francisco, CA; Washington, D.C.",
+      "url": "https://jobs.ashbyhq.com/ramp/6c1c3192-2508-4805-9dbb-08a4f581b44d",
+      "source": "Employer career site",
+      "posted": "2026-10-27T20:09:06.102+00:00",
+      "mode": "Hybrid",
+      "categories": [
+        "Sales"
+      ],
+      "types": [
+        "Full-time"
+      ],
+      "minimum": 110000,
+      "maximum": 130000,
+      "firstSeen": "2026-12-03T01:43:03.250616+00:00"
+    },
+    {
+      "id": "ashby/ramp:b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe",
+      "title": "Fraud Operations Specialist",
+      "company": "Ramp",
+      "location": "Remote (US)",
+      "url": "https://jobs.ashbyhq.com/ramp/b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe",
+      "source": "Employer career site",
+      "posted": "2026-11-04T20:58:36.946+00:00",
+      "mode": "Remote",
+      "categories": [
+        "Business administration / development",
+        "Specialist"
+      ],
+      "types": [
+        "Full-time"
+      ],
+      "minimum": 80000,
+      "maximum": 155000,
+      "firstSeen": "2026-12-03T01:43:03.250616+00:00"
+    },
+    {
+      "id": "ashby/ramp:55bd9ab4-8edc-4493-b577-4277ad2f9ae6",
+      "title": "Risk Operations Specialist, Onboarding",
+      "company": "Ramp",
+      "location": "Remote (US)",
+      "url": "https://jobs.ashbyhq.com/ramp/55bd9ab4-8edc-4493-b577-4277ad2f9ae6",
+      "source": "Employer career site",
+      "posted": "2026-11-12T01:19:57.296+00:00",
+      "mode": "Remote",
+      "categories": [
+        "Business administration / development",
+        "Specialist"
+      ],
+      "types": [
+        "Full-time"
+      ],
+      "minimum": 100000,
+      "maximum": 155000,
+      "firstSeen": "2026-12-03T01:43:03.250616+00:00"
+    }
+  ]
+}
